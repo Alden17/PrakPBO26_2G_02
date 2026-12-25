@@ -3,8 +3,8 @@
 
 **Program Studi:** D-IV Teknik Informatika  
 **Mata Kuliah:** Pemrograman Berorientasi Objek  
-**Nama:** [Nama Mahasiswa]  
-**NIM:** [NIM]  
+**Nama:** [Alden Dzakwan S]  
+**NIM:** [254107020106]  
 
 ---
 
