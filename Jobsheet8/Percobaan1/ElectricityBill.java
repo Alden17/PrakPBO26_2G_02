@@ -1,4 +1,4 @@
-package Jobsheet8.Percobaan1;
+package Percobaan1;
 
 public class ElectricityBill implements Payable {
     private int kwh;

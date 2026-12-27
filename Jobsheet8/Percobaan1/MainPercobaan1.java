@@ -1,4 +1,4 @@
-package Jobsheet8.Percobaan1;
+package Percobaan1;
 
 public class MainPercobaan1 {
     public static void main(String[] args) {

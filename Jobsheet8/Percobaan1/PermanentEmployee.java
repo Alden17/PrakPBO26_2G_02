@@ -1,4 +1,4 @@
-package Jobsheet8.Percobaan1;
+package Percobaan1;
 
 public class PermanentEmployee extends Employee implements Payable {
     private int salary;
@@ -18,7 +18,7 @@ public class PermanentEmployee extends Employee implements Payable {
 
     @Override
     public int getPaymentAmount() {
-        return (int) (salary + 0.05 * salary);
+        return (int) (salary + 0.05 * salary); // gaji + bonus 5%
     }
 
     @Override
