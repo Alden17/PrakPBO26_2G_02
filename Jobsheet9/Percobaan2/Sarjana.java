@@ -1,4 +1,4 @@
-package Jobsheet9.Percobaan2;
+package Percobaan2;
 
 public class Sarjana extends Mahasiswa implements ICumlaude {
     public Sarjana(String nama) {

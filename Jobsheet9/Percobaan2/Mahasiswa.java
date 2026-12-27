@@ -1,4 +1,4 @@
-package Jobsheet9.Percobaan2;
+package Percobaan2;
 
 public class Mahasiswa {
     protected String nama;

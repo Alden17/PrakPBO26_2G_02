@@ -1,4 +1,4 @@
-package Jobsheet9.Percobaan1;
+package Percobaan1;
 
 public class Orang {
     private String nama;
