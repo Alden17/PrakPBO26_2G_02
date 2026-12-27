@@ -1,4 +1,4 @@
-package Jobsheet10.Langkah1;
+package Langkah2;
 
 public class CheckingAccount extends Account {
     private static final double MONTHLY_FEE = 15000;

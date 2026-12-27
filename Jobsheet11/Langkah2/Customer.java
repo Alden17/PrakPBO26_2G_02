@@ -1,4 +1,4 @@
-package Jobsheet10.Langkah1;
+package Langkah2;
 
 public class Customer {
     private String name;

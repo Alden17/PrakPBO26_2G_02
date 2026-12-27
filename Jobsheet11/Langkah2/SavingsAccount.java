@@ -1,4 +1,4 @@
-package Jobsheet10.Langkah1;
+package Langkah2;
 
 public class SavingsAccount extends Account implements InterestBearing {
     private static final double MINIMUM_BALANCE = 50000;
